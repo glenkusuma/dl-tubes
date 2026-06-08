@@ -1,0 +1,29 @@
+{
+  "run": "2026-06-07-2325_lr0.0003_bs32",
+  "seed": 42,
+  "img_size": 224,
+  "batch_size": 32,
+  "learning_rate": 0.0003,
+  "fine_tune_lr": 1e-05,
+  "epochs_feature_extraction": 20,
+  "epochs_fine_tune": 50,
+  "labels": [
+    "label_FL",
+    "label_FR",
+    "label_RL",
+    "label_RR",
+    "label_H"
+  ],
+  "num_labels": 5,
+  "train_ratio": 0.7,
+  "val_ratio": 0.2,
+  "test_ratio": 0.1,
+  "dataset_dir": "../car-3d-viewer/dataset/full",
+  "total_samples": 31200,
+  "train_samples": 21824,
+  "val_samples": 6240,
+  "test_samples": 3136,
+  "model_arch": "MobileNetV3Large",
+  "base_trainable_layers": 40,
+  "total_params": 3120005
+}

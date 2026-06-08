@@ -1,0 +1,3 @@
+[submodule "car-3d-viewer"]
+	path = car-3d-viewer
+	url = https://github.com/glenkusuma/car-3d-viewer.git

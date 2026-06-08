@@ -1,0 +1,49 @@
+--- FL (label_FL) ---
+              precision    recall  f1-score   support
+
+      closed       0.98      0.92      0.95      1657
+        open       0.91      0.97      0.94      1479
+
+    accuracy                           0.94      3136
+   macro avg       0.94      0.95      0.94      3136
+weighted avg       0.95      0.94      0.94      3136
+
+--- FR (label_FR) ---
+              precision    recall  f1-score   support
+
+      closed       0.96      0.95      0.95      1664
+        open       0.94      0.95      0.95      1472
+
+    accuracy                           0.95      3136
+   macro avg       0.95      0.95      0.95      3136
+weighted avg       0.95      0.95      0.95      3136
+
+--- RL (label_RL) ---
+              precision    recall  f1-score   support
+
+      closed       0.96      0.97      0.97      1701
+        open       0.97      0.95      0.96      1435
+
+    accuracy                           0.96      3136
+   macro avg       0.96      0.96      0.96      3136
+weighted avg       0.96      0.96      0.96      3136
+
+--- RR (label_RR) ---
+              precision    recall  f1-score   support
+
+      closed       0.96      0.96      0.96      1734
+        open       0.95      0.95      0.95      1402
+
+    accuracy                           0.96      3136
+   macro avg       0.96      0.96      0.96      3136
+weighted avg       0.96      0.96      0.96      3136
+
+--- H (label_H) ---
+              precision    recall  f1-score   support
+
+      closed       0.98      0.98      0.98      2026
+        open       0.97      0.96      0.97      1110
+
+    accuracy                           0.98      3136
+   macro avg       0.97      0.97      0.97      3136
+weighted avg       0.98      0.98      0.98      3136

@@ -1,0 +1,2 @@
+run,seed,img_size,batch_size,learning_rate,fine_tune_lr,epochs_feature_extraction,epochs_fine_tune,num_labels,train_ratio,val_ratio,test_ratio,dataset_dir,total_samples,train_samples,val_samples,test_samples,model_arch,base_trainable_layers,total_params,test_loss,test_accuracy,test_auc,hamming_loss,exact_match_ratio
+2026-06-07-2325_lr0.0003_bs32,42,224,32,0.0003,1e-05,20,50,5,0.7,0.2,0.1,../car-3d-viewer/dataset/full,31200,21824,6240,3136,MobileNetV3Large,40,3120005,0.10764525085687637,0.9588010311126709,0.9935848116874695,0.041198979591836736,0.8242984693877551

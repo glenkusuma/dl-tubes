@@ -1,0 +1,56 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Tool caches
+.commandcode/
+.kiro/
+.mcp.json
+opencode.jsonc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+AGENTS.md
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/
+.jupyter/
+.jupyter_ystore.db
+
+# Local env files
+.env
+.env.*
+!.env.example
+.envs/
+.envrc
+
+# Runtime artifacts
+logs/
+runs/
+_inference_tmp/
+
+# Local reference / scratch
+_local/
+
+# Session artifacts
+session-ses_*.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.~lock.*
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# Data artifacts
+data/
