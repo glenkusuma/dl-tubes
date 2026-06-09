@@ -32,6 +32,27 @@ MobileNetV3Large (3.12M params) with a 5-unit sigmoid head. Input: 224×224 RGB.
 - [Bun](https://bun.sh/) (for car-3d-viewer submodule)
 - NVIDIA GPU + CUDA drivers (optional, for GPU training)
 
+## Quick Start (First-time Setup)
+
+Clone the repository, initialize the submodule, and install dependencies:
+
+```bash
+# 1. Clone with submodule (or init later)
+git clone --recurse-submodules https://github.com/glenkusuma/dl-tubes.git
+cd dl-tubes
+
+# If already cloned without --recurse-submodules:
+# git submodule update --init --recursive
+
+# 2. Install Python dependencies
+uv sync
+
+# 3. Generate .env and validate
+uv run python scripts/setup_local.py
+```
+
+The `setup_local.py` script will create `.env` from `.env.example`, set `JUPYTER_PORT=8891`, generate a `JUPYTER_TOKEN`, run `uv sync` if not already done, and validate the environment.
+
 ## Setup
 
 ### CPU
